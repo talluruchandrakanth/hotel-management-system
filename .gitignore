@@ -1,0 +1,14 @@
+# Compiled Java files
+*.class
+
+# Generated data file
+backup
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
